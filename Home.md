@@ -39,7 +39,6 @@ Module defines classes with predefined sizes and behaviors like u8, u16, i16, i6
 Some conversions are avalible:
 ```py
 >>> num = Binary("FA") # 11111010
-'fa'
 ```
 To string
 ```py
@@ -48,9 +47,9 @@ To string
 >>> num.to_string() # ignores formatting
 '11111010'
 >>> num.as_hex()
+'fa'
+```
 
-```
-```
 To int conversions to floats have almost no cost (reinterpreting array of bytes)
 ```py
 >>> int(num)
